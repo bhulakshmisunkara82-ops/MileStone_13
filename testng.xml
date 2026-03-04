@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Milestone13Suite" parallel="methods" thread-count="2">
+
+    <test name="Milestone13Tests">
+        <classes>
+
+            <class name="Milestone_13_Task.AccessibilityTests"/>
+            <class name="Milestone_13_Task.PerformanceTests"/>
+            <class name="Milestone_13_Task.RetryDemoTest"/>
+            <class name="Milestone_13_Task.CITests"/>
+
+        </classes>
+    </test>
+
+</suite>
